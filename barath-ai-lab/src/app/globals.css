@@ -579,7 +579,7 @@ html.js [data-hero] {
 @media (max-aspect-ratio: 85/100), (max-width: 640px) {
   .hero-side {
     top: 65%;
-    font-size: clamp(17px, 5.2vw, 24px);
+    font-size: clamp(15px, 4.6vw, 24px);
   }
   .hero-side--left { left: 24px; right: auto; text-align: left; }
   .hero-side--right { right: 24px; left: auto; text-align: right; }

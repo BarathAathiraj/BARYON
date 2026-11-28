@@ -6,7 +6,7 @@ export function HeroTypography() {
   const { left, right } = profile.hero;
   return (
     <>
-      <a href="#lab" className="hero-side hero-side--left" data-hero aria-label={`${left.join("")} — go to the AI Lab`}>
+      <a href="#lab" className="hero-side hero-side--left" data-hero aria-label={`${left.join(" ")} — go to the AI Lab`}>
         {left.map((line) => (
           <span key={line} className="line" aria-hidden>
             {line}

@@ -14,9 +14,9 @@ export const profile = {
   year: "2026",
 
   hero: {
-    // Lines are broken deliberately — keep them short.
-    left: ["Research &", "Experimenta", "tion"],
-    right: ["Production", "AI", "projects"],
+    // One entry per line.
+    left: ["Research", "And", "Experimentation"],
+    right: ["Production", "AI", "Projects"],
     // Two-line telemetry, bottom-left of the hero frame — Chennai, India.
     meta: ["13.0827° N", "80.2707° E"],
     // Optional two-line text for the bottom-right corner. [] hides it.
