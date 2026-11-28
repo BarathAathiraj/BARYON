@@ -23,6 +23,14 @@ npm run start      # serve the production build
 npm run typecheck  # TypeScript only
 ```
 
+## The AI companion
+
+A small animated figure ("Night Sentinel") sits in the corner: click it to
+chat, drag it and it drives to the new spot. Out of the box the chat runs
+in clearly-labelled mock mode. To connect your own model, copy
+`.env.example` to `.env.local`, set `ASSISTANT_BACKEND_URL`, and read
+[docs/COMPANION.md](docs/COMPANION.md). `npm test` runs its unit tests.
+
 ## Deploy to Vercel
 
 1. Push this folder to a GitHub repository.

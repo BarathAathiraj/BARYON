@@ -6,6 +6,7 @@ import "@fontsource/poppins/latin-800.css";
 import "@fontsource/roboto-mono/latin-300.css";
 import "@fontsource/roboto-mono/latin-400.css";
 import "./globals.css";
+import { Analytics } from "@vercel/analytics/next";
 import { profile } from "@/data/profile";
 import { Providers } from "@/components/layout/Providers";
 
@@ -36,6 +37,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           Skip to content
         </a>
         <Providers>{children}</Providers>
+        <Analytics />
       </body>
     </html>
   );
